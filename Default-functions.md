@@ -1,4 +1,3 @@
-# Default functions
 Since this is javascript, anything outside of the following default functions will execute as soon as it is loaded. In flow, this occurs 20 seconds after the UI is loaded or when the user triggers execution of the script.
 
 ## ``run()``
