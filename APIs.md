@@ -20,7 +20,7 @@ this.$api.variables.set(var_name, unit, value)
 // Event: this.$api.toolbar.set('K:PARKING_BRAKE_SET', 'bool', 1)
 ```
 
-## Toolbar
+# Toolbar
 Get the list of panels available in the sim's toolbar:
 ```js 
 this.$api.toolbar.get_panels()
@@ -38,7 +38,7 @@ Close an in-game panel. The ID can be acquired using ``get_panels``:
 this.$api.toolbar.close_panel(panel_id)
 ```
 
-## DataStore
+# DataStore
 You can persist data (Object or Array structure) to be used in future sessions:
 ```js 
 this.$api.datastore.export(data)
@@ -48,7 +48,7 @@ You can restore data that was persisted in previous sessions:
 this.$api.datastore.import()
 ```
 
-## Community
+# Community
 To get available multiplayer servers:
 ```js 
 this.$api.community.get_servers()
@@ -66,7 +66,7 @@ To change the user's current multiplayer server:
 this.$api.community.set_server(server_name)
 ```
 
-## Airports
+# Airports
 To get airport data for a specific ICAO or part of an ICAO:
 ```js 
 this.$api.airports.find_airport_by_icao(icao, (airports) => {
@@ -93,7 +93,7 @@ this.$api.airports.find_airports_by_coords(uid, lon, lat, radius, limit,
 ``callback_failed(Object)``: If the search failed, the error will return here.  
 ``init``: Return all airports in the *callback_added* callback (instead of only the changes).  
 
-## Weather
+# Weather
 To get all available weather presets:
 ```js 
 this.$api.weather.get_presets()
@@ -115,7 +115,7 @@ this.$api.weather.find_metar_from_coords(lat, lon, (metar) => {
 })
 ```
 
-## Time
+# Time
 To set the time of day (seconds from midnight local):
 ```js 
 this.$api.time.set_local_time(local_time_of_day)
@@ -152,7 +152,7 @@ this.$api.time.set_time_by_moment(moment)
 ``astronomicalDawn``: The sun-time for night ends (morning astronomical twilight starts)  
 ``astronomicalDusk``: The sun-time for night starts (dark enough for astronomical observations)  
 
-## Twitch
+# Twitch
 To get if the Twitch integration is connected or not:
 ```js 
 this.$api.twitch.is_connected()
