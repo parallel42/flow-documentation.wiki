@@ -1,6 +1,6 @@
 Since this is javascript, anything outside of the following default functions will execute as soon as it is loaded. In flow, this occurs 20 seconds after the UI is loaded or when the user triggers execution of the script.
 
-## ``run()``
+# ``run()``
 *"run"* will execute when the user clicks the tile or uses the Concierge via Flow.
  - Returning a duration (in ms) will delay the closure of the flow wheel by the specified duration. 
  - Returning ``true`` leaves flow open.
@@ -12,7 +12,7 @@ run(() => {
 }
 ```
 
-## ``exit()``
+# ``exit()``
 *"exit"* will execute before the script is reloaded or deleted. For the good of everyone, please be diligent and clear your loops, intervals and timeouts here.
 
 ```js
@@ -21,7 +21,7 @@ exit(() => {
 }
 ```
 
-## ``state()``
+# ``state()``
 *"state"* will automatically execute every 500ms and updates the content of the script's tile. MDI icons are supported here (e.g. mdi:airplane). A full list of icons is available here: https://pictogrammers.github.io/@mdi/font/6.9.96/
 ```js
 state(() => {
@@ -29,7 +29,7 @@ state(() => {
 }
 ```
 
-## ``info()``
+# ``info()``
 *"info"* will automatically execute every 500ms and updates the content shown in the center circle when the tile is hovered. MDI icons are not supported here.
 ```js
 state(() => {
@@ -37,7 +37,7 @@ state(() => {
 }
 ```
 
-## ``twitch_message(message)``
+# ``twitch_message(message)``
 If the Twitch integration is enabled by the user in the Flow settings, chat messages will come through *"twitch_message"*. If the user specified a command via the script settings, this will only execute if the command is found within the message. Otherwise, every message will come through.
 ```js
 twitch_message((message) => {
