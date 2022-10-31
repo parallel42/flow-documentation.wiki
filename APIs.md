@@ -1,4 +1,4 @@
-## Sim Variables
+# Sim Variables
 Simulation variables can be found in the documentation here:  
 https://docs.flightsimulator.com/html/Programming_Tools/SimVars/Simulation_Variables.htm
 \
