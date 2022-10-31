@@ -107,14 +107,12 @@ To get the METAR of a specific station:
 this.$api.weather.find_metar_by_icao(icao, (metar) => {
 	// metar here
 })
-// data returns via the callback method
 ```
 To get the METAR of the closest station:
 ```js 
 this.$api.weather.find_metar_from_coords(lat, lon, (metar) => {
 	// metar here
 })
-// data returns via the callback method
 ```
 
 ## Time
