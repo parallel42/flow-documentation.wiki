@@ -67,15 +67,22 @@ this.$api.community.set_server(server_name)
 ```
 
 ## Airports
-To get airport data for a specific ICAO:
+To get airport data for a specific ICAO or part of an ICAO:
 ```js 
-this.$api.airports.find_airport_by_icao(icao, callback)
-// data returns via the callback method
+this.$api.airports.find_airport_by_icao(icao, (airports) => {
+	// airports code here
+})
 ```
 To get airports within a radius of a specified Lat/Lon:
 ```js 
-this.$api.airports.find_airports_by_coords(uid, lon, lat, radius, limit, callback_added, callback_removed, callback_failed, init)
-// data returns via the 3 callback methods
+this.$api.airports.find_airports_by_coords(uid, lon, lat, radius, limit,
+	(callback_added) => {
+	// added airports here
+	}, (callback_removed) => {
+	// removed airports here
+	}, (callback_failed) => {
+	// failed object here
+	}, init)
 ```
 ``uid``: A reusable unique identifier (String)
 ``lon, lat``: Coordinates  
@@ -97,12 +104,16 @@ this.$api.weather.set_preset(preset_index)
 ```
 To get the METAR of a specific station:
 ```js 
-this.$api.weather.find_metar_by_icao(icao, callback)
+this.$api.weather.find_metar_by_icao(icao, (metar) => {
+	// metar here
+})
 // data returns via the callback method
 ```
 To get the METAR of the closest station:
 ```js 
-this.$api.weather.find_metar_from_coords(lat, lon, callback)
+this.$api.weather.find_metar_from_coords(lat, lon, (metar) => {
+	// metar here
+})
 // data returns via the callback method
 ```
 
