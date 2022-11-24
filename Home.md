@@ -9,4 +9,4 @@ While there is a code editor in sim, we **strongly recommend** using a full exte
 
 MSFS has a tendency to reload panels at random times and might lead you to loose some unsaved changes if you code directly in the sim.
 
-To debug your scripts in more detail, navigate to ``http://127.0.0.1:19999`` in your browser or use the **Coherent GT Debugger** executable that comes with the MSFS SDK (``SDK\Tools\CoherentGT Debugger\Debugger.exe``) and select **//42 Flow**.
+To debug your scripts in more detail, navigate to ``http://127.0.0.1:19999`` in your browser or use the **Coherent GT Debugger** executable that comes with the MSFS SDK (``SDK\Tools\CoherentGT Debugger\Debugger.exe``) and select **//42 Flow** from the list.
