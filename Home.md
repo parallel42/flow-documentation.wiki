@@ -9,6 +9,8 @@
 Flow is a menu replacement system for Microsoft Flight Simulator 2020. Not only does it offer better menus, it also enables Pro users to create their own scripts within the simulator.
 
 Scripting in Flow is fairly straightforward. Flow's scripting engine taps into the sim's javascript confines to give you access to data and functions you normally wouldn't have access to outside of JS. We've built our own internal APIs to make it easy for anyone with basic knowledge of javascript to create scripts.
+
+To export and share your scripts, please go here: [Sharing scripts (Flow Pro)](https://github.com/parallel42/flow-documentation/wiki/4.-Sharing-scripts-(Flow-Pro))
 <br/>
 <br/>
 
