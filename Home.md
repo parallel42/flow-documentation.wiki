@@ -15,7 +15,7 @@ To export and share your scripts, please go here: [Sharing scripts (Flow Pro)](h
 <br/>
 
 ## Keven's notes
-While there is a code editor in sim, we **strongly recommend** using a full external code editor (like [Visual Studio Code](https://code.visualstudio.com/)) to write your code. You can easily copy back-forth between the Flow script editor and your external code editor. 
+While there is a code editor in sim, we **strongly recommend** using a full external code editor (like [Visual Studio Code](https://code.visualstudio.com/)) to write your code. You can use the Working Directory function at the bottom of the Script Editor's Settings page to automatically update your code from a folder on your PC. Alternatively, you can easily copy back-forth between the Flow script editor and your external code editor. 
 
 MSFS has a tendency to reload panels at random times and might lead you to loose some unsaved changes if you create directly in the sim.
 
