@@ -13,7 +13,7 @@ Scripting in Flow is fairly straightforward. Flow's scripting engine taps into t
 The User Agent of the sim's UI is:  
 _"Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/604.1.38 (KHTML, like Gecko) Chrome/49.0.2623 Safari/604.1.38 CoherentGT/2.0"_
 
-To export and share your scripts, please go here: [Sharing scripts (Flow Pro)](https://github.com/parallel42/flow-documentation/wiki/4.-Sharing-scripts-(Flow-Pro))
+To export and share your scripts, please go here: [Sharing scripts (Flow Pro)](https://github.com/parallel42/flow-documentation/wiki/2.-Sharing-scripts-(Flow-Pro))
 <br/>
 <br/>
 
